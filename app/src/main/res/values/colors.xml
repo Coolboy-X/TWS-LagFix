@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Design-system tokens converted from the OKLCH palette and verified for
+    WCAG 2.2 AA contrast. Light-mode status hues fail AA as body text on the
+    background (success 2.90:1, warn 2.15:1, danger 3.83:1), so separate
+    text-safe status colours exist alongside the fill colours. ds_muted is
+    #64686E so secondary text also reaches AA on ds_surface and
+    ds_surface_raised (5.14:1 and 4.69:1).
+-->
+<resources>
+    <color name="ds_background">#F9FAFB</color>
+    <color name="ds_surface">#F4F5F7</color>
+    <color name="ds_surface_raised">#E9EBEE</color>
+    <color name="ds_foreground">#181B1F</color>
+    <color name="ds_muted">#64686E</color>
+    <color name="ds_outline">#DADBDD</color>
+    <color name="ds_outline_variant">#E5E7E9</color>
+
+    <color name="ds_primary">#296CD8</color>
+    <color name="ds_on_primary">#FCFCFC</color>
+    <color name="ds_primary_container">#D8E2F3</color>
+    <color name="ds_secondary">#C16ABA</color>
+    <color name="ds_secondary_container">#ECDFED</color>
+    <color name="ds_tertiary">#009956</color>
+    <color name="ds_tertiary_container">#CDE6DD</color>
+
+    <color name="ds_status_success">#3AA85B</color>
+    <color name="ds_status_success_container">#D6E9DE</color>
+    <color name="ds_status_success_text">#137738</color>
+    <color name="ds_status_warning">#DCA331</color>
+    <color name="ds_status_warning_container">#F0E6D3</color>
+    <color name="ds_status_warning_text">#8A5600</color>
+    <color name="ds_status_danger">#E64343</color>
+    <color name="ds_status_danger_container">#F2DCDE</color>
+    <color name="ds_status_danger_text">#B02A2D</color>
+</resources>

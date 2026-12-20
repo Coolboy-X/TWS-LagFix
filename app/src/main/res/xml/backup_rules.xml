@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Only the onboarding flag is persisted. Call mode stores no history, no
+    recordings and no measurements, so the default backup of that flag is fine.
+-->
+<full-backup-content />

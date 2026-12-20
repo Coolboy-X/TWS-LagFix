@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ds_background">#090909</color>
+    <color name="ds_surface">#121212</color>
+    <color name="ds_surface_raised">#1F1F1F</color>
+    <color name="ds_foreground">#DEDEDE</color>
+    <color name="ds_muted">#929292</color>
+    <color name="ds_outline">#2F2F2F</color>
+    <color name="ds_outline_variant">#222222</color>
+
+    <color name="ds_primary">#6FA4FC</color>
+    <color name="ds_on_primary">#090B0F</color>
+    <color name="ds_primary_container">#1F2633</color>
+    <color name="ds_secondary">#D991D2</color>
+    <color name="ds_secondary_container">#322631</color>
+    <color name="ds_tertiary">#60BB83</color>
+    <color name="ds_tertiary_container">#1E2D24</color>
+
+    <color name="ds_status_success">#60BB83</color>
+    <color name="ds_status_success_container">#1E2D24</color>
+    <color name="ds_status_success_text">#60BB83</color>
+    <color name="ds_status_warning">#F7B83D</color>
+    <color name="ds_status_warning_container">#3B301A</color>
+    <color name="ds_status_warning_text">#F7B83D</color>
+    <color name="ds_status_danger">#EA6A64</color>
+    <color name="ds_status_danger_container">#301E1D</color>
+    <color name="ds_status_danger_text">#EA6A64</color>
+</resources>

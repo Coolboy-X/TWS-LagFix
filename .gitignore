@@ -1,0 +1,16 @@
+# Build artifacts & caches
+.gradle/
+.kotlin/
+.acside/
+build/
+app/build/
+local.properties
+
+# Keystore & signing secrets (never commit)
+*.jks
+*.keystore
+keystore.properties
+
+# Misc
+.DS_Store
+*.log

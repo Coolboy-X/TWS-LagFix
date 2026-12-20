@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TWS LagFix</string>
+
+    <!-- Generic -->
+    <string name="action_back">Back</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_done">Done</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="action_open_app_settings">Open app settings</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_step_of">Step %1$d of %2$d</string>
+    <string name="onboarding_title_what">Lower delay with the call audio link</string>
+    <string name="onboarding_body_what">Low latency mode asks Android to send your game, video or call audio through your earbuds\' call connection instead of the media connection. Call connections are built for quick two-way audio, so many earbuds add noticeably less delay.</string>
+    <string name="onboarding_body_tradeoff">The trade-off: sound becomes mono call quality and a microphone indicator appears while it is on. How much delay drops depends on your phone and earbuds. Some phones keep game and video sound on the media connection.</string>
+    <string name="onboarding_title_connect">Connect your earbuds</string>
+    <string name="onboarding_body_connect">Pair your earbuds in Android\'s Bluetooth settings, then come back here. The app only needs them connected — it asks for no Bluetooth permission.</string>
+    <string name="onboarding_title_use">How to use low latency mode</string>
+    <string name="onboarding_body_use">Low latency mode is manual: start it when you need it and stop it when you finish. While it is on, the app holds the microphone open only to keep the earbud call link alive. Nothing is recorded or stored.</string>
+    <string name="onboarding_step_start">Tap Start low latency mode and wait until it says it is on.</string>
+    <string name="onboarding_step_open">Open your game, video or call as usual.</string>
+    <string name="onboarding_step_stop">Tap Stop low latency mode, use Stop in the notification, or tap the Quick Settings tile when you finish.</string>
+    <string name="onboarding_note_auto_stop">If the earbuds disconnect, low latency mode stops by itself.</string>
+
+    <!-- Main screen -->
+    <string name="call_title">Low latency mode</string>
+    <string name="call_state_idle_title">Off</string>
+    <string name="call_state_idle_body">Ready. Uses your earbuds\' call link for lower delay.</string>
+    <string name="call_state_starting_title">Starting…</string>
+    <string name="call_state_starting_body">Waiting for Android to confirm your earbuds\' call link.</string>
+    <string name="call_state_active_title">On</string>
+    <string name="call_state_active_body">Call link confirmed. Open your game, video or call.</string>
+    <string name="call_state_stopping_title">Stopping…</string>
+    <string name="call_state_stopping_body">Releasing the call link and microphone.</string>
+    <string name="call_state_failed_title">Not running</string>
+    <string name="call_failed_no_earbuds">No connected Bluetooth earbuds were offered for calls. Connect your earbuds and try again.</string>
+    <string name="call_failed_mic_permission">Microphone access is needed to keep the call link open. Allow it and try again.</string>
+    <string name="call_failed_routing_refused">Android did not switch audio to your earbuds\' call link. Your phone or earbuds may not allow this. Try reconnecting the earbuds.</string>
+    <string name="call_failed_mic_unavailable">The microphone capture could not run. Another app may be using the microphone.</string>
+    <string name="call_failed_service_unavailable">Android did not allow the low latency mode service to start. Keep the app open and try again.</string>
+    <string name="call_action_start">Start mode</string>
+    <string name="call_action_stop">Stop mode</string>
+    <string name="call_action_cancel_start">Cancel</string>
+    <string name="call_stopping_label">Stopping…</string>
+    <string name="call_mic_denied_title">Microphone access is off</string>
+    <string name="call_mic_denied_body">Low latency mode needs the microphone only to keep the earbud call link open; nothing is recorded. Allow microphone access to continue.</string>
+    <string name="call_stopped_disconnected">Earbuds disconnected, so low latency mode stopped.</string>
+    <string name="call_notification_warning">Notifications are off, so the status-bar Stop button is hidden. Low latency mode is still running.</string>
+
+    <!-- Route card -->
+    <string name="call_route_section">Audio route</string>
+    <string name="call_route_earbuds">Earbuds</string>
+    <string name="call_route_earbuds_none">Not connected</string>
+    <string name="call_route_media">Media output</string>
+    <string name="call_route_media_none">None reported</string>
+    <string name="call_route_media_hint">Likely route.</string>
+    <string name="call_route_call_link">Call link</string>
+    <string name="call_route_call_link_none">Not selected</string>
+    <string name="call_route_call_link_hint">Confirmed when on.</string>
+    <string name="call_route_chip_likely">Likely</string>
+    <string name="call_route_chip_confirmed">Confirmed</string>
+
+    <!-- Guidance -->
+    <string name="call_tradeoffs_title">What to expect</string>
+    <string name="call_tradeoffs_body">Mono audio and mic indicator while on.</string>
+    <string name="call_steps_title">Using low latency mode</string>
+    <string name="call_step_start">Tap Start mode and wait until it says On.</string>
+    <string name="call_step_open">Open your game, video or call as usual.</string>
+    <string name="call_step_stop">Tap Stop mode, use Stop in the notification, or tap the Quick Settings tile when done.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Low latency mode</string>
+    <string name="notification_channel_description">Shows while low latency mode is keeping the earbuds\' call link open.</string>
+    <string name="notification_title">Low latency mode</string>
+    <string name="notification_text_starting">Connecting to earbuds\' call link…</string>
+    <string name="notification_text">Earbuds\' call link active · Mono audio</string>
+    <string name="notification_big_text_starting">Connecting to your earbuds\' call link. Low latency mode starts once Android confirms the route and the microphone capture is running.</string>
+    <string name="notification_big_text">Earbuds\' call link is active and the microphone capture is keeping it open. Audio is mono while low latency mode is on. Stop from here when you finish.</string>
+    <string name="notification_stop">Stop</string>
+
+    <!-- Quick Settings tile -->
+    <string name="tile_label">Low latency mode</string>
+    <string name="tile_state_off">Off</string>
+    <string name="tile_state_mic_needed">Mic access needed</string>
+    <string name="tile_state_starting">Starting…</string>
+    <string name="tile_state_active">Active</string>
+    <string name="tile_state_stopping">Stopping…</string>
+    <string name="tile_state_no_earbuds">No earbuds</string>
+    <string name="tile_state_route_refused">Route refused</string>
+    <string name="tile_state_mic_unavailable">Mic unavailable</string>
+    <string name="tile_state_unavailable">Unavailable</string>
+    <string name="tile_content_description">%1$s, %2$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="settings_notifications_on">Notifications are allowed, so the Stop button is visible in the status bar.</string>
+    <string name="settings_notifications_off">Notifications are off. Low latency mode still runs, but the status-bar Stop button is hidden.</string>
+    <string name="settings_open_notification_settings">Open notification settings</string>
+    <string name="settings_notifications_chip_on">On</string>
+    <string name="settings_notifications_chip_off">Off</string>
+    <string name="settings_section_data">Your data</string>
+    <string name="settings_data_body">The app has no internet permission, so nothing can leave your phone. While low latency mode is on, microphone audio is read and discarded immediately — never stored, recorded or logged. Only the introduction-complete flag is kept on the device.</string>
+    <string name="settings_section_about">About low latency mode</string>
+    <string name="settings_about_body">Low latency mode asks Android for your earbuds\' communication route. It keeps a microphone capture open so the platform holds the call link: Bluetooth SCO on Android 8–11, and the communication device switch on Android 12+. It cannot change Bluetooth codecs, earbud firmware or other apps. Sound quality becomes call quality. Some phones may refuse or keep media on the media route; the app reports that instead of pretending it worked.</string>
+    <string name="settings_reset_onboarding">Replay introduction</string>
+</resources>
